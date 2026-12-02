@@ -1,19 +1,19 @@
 #include <iostream>
-
+using namespace std;
 int main()
 {
-    int number;
+    int num;
 
-    std::cout << "Enter a number: ";
-    std::cin >> number;
+    cout << "Enter a number: ";
+    cin >> num;
 
-    if (number % 2 == 0)
+    if (num % 2 == 0)
     {
-        std::cout << number << " is even.\n";
+        cout << num << " is even.\n";
     }
     else
     {
-        std::cout << number << " is odd.\n";
+    cout << num << " is odd.\n";
     }
 
     return 0;
