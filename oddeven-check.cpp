@@ -1,19 +1,22 @@
+
 #include <iostream>
 using namespace std;
+
 int main()
 {
     int num;
 
-    cout << "Enter a number: ";
+    cout << "Enter a number of rows: ";
     cin >> num;
 
-    if (num % 2 == 0)
+    for (int i = 1; i <= num; i++)
     {
-        cout << num << " is even.\n";
-    }
-    else
-    {
-    cout << num << " is odd.\n";
+        for (int j = 0; j < i; j++)
+        {
+            cout << char('A' + j) << " ";
+        }
+
+        cout << endl;
     }
 
     return 0;
